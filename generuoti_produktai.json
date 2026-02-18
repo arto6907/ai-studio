@@ -1,0 +1,95 @@
+{
+  "date": "2026-02-16 21:26:17",
+  "title": "Klasikinės Meilės Gėlės",
+  "facts": {
+    "geles": [
+      "rožės",
+      "tulips",
+      "gerberos"
+    ],
+    "spalvos": [
+      "raudona",
+      "rožinė",
+      "balta",
+      "geltona"
+    ],
+    "ipakavimas": "stilinga širdelės formos dėžutė"
+  },
+  "description": "Klasikinio stiliaus gėlių puokštė, skirta išreikšti šilumą ir meilę. Raudonos rožės, baltos gipsofilijos ir geltonos tulpės sukurą romantišką kompoziciją, kuri patiks bet kuriam mylimiausiam žmogui. Gėlės yra elegantiškai supakuotos stilingoje širdelės formos dėžutėje.",
+  "altText": "Klasikinės gėlės stilingoje širdelės formos dėžutėje."
+},
+{
+  "date": "2026-02-17 09:55:09",
+  "title": "Žavingos Tulpės ir Gvazdikėliai - Puikūs Dovanos!",
+  "facts": {
+    "geles": [
+      {
+        "pavadinimas": "Tulpės",
+        "kiekis": 12
+      },
+      {
+        "pavadinimas": "Gvazdikėliai",
+        "kiekis": 15
+      }
+    ],
+    "spalvos": [
+      {
+        "spalva": "Raudona",
+        "procentai": 40
+      },
+      {
+        "spalva": "Geltona",
+        "procentai": 30
+      },
+      {
+        "spalva": "Mėlyna",
+        "procentai": 30
+      }
+    ],
+    "ipakavimas": ""
+  },
+  "description": "Siūlome žavingas tulpės ir gvazdikėlių kompozicijas, puikias dovanas bet kokiai progai! Mūsų gėlės yra šviežios ir gražios, o mes siūlome įvairių spalvų pasirinkimą.  ",
+  "altText": "Žavingos tulpės ir gvazdikėlių kompozicijos"
+},
+{
+  "date": "2026-02-17 10:14:59",
+  "source_file": "image",
+  "title": "Gėlių Urna - Dovana Mylimiems",
+  "facts": {
+    "geles": [
+      {
+        "pavadinimas": "Rožės",
+        "kiekis": "gausi puokštė"
+      }
+    ],
+    "spalvos": [
+      {
+        "spalva": "Raudonas",
+        "procentai": 100
+      }
+    ],
+    "ipakavimas": "stilinga širdelės formos dėžutė"
+  },
+  "description": "Puokštė raudonų rožių, skirta išreikšti gilią meilę ir aistrą. Šis gėlių rinkinys – puiki dovana ypatingoms progoms.",
+  "altText": "Raudonų rožių puokštė stilingoje širdelės formos dėžutėje."
+},
+{
+  "title": "Raudona Gėlių kompozicija - Elegantiškas pasirinkimas",
+  "facts": {
+    "geles": [
+      {
+        "pavadinimas": "Gėlių kompozicija",
+        "kiekis": "gausi puokštė"
+      }
+    ],
+    "spalvos": [
+      {
+        "spalva": "Raudona",
+        "procentai": 100
+      }
+    ],
+    "ipakavimas": ""
+  },
+  "description": "Elegiška raudonos spalvos gėlių kompozicija, kuri puikiai tiks ypatingoms progoms. Gausi puokštė suteiks šilumos ir grožio bet kuriam renginiui.",
+  "altText": "Raudona gėlių kompozicija - elegantiškas pasirinkimas"
+},
